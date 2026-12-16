@@ -95,18 +95,27 @@ Every repository found under the [`skydive-alternative`](https://github.com/topi
 | [lynote-ai/ai-tutor](https://github.com/lynote-ai/ai-tutor) | 298 | Python | A study agent that asks before it acts. An Agent Skill whose permissions are a table, and a benchmark of what 19 models do when a student asks them to move an exam, wipe a histo… |
 | [EschatiaLabs/localdive](https://github.com/EschatiaLabs/localdive) | 275 | Python | The fully local, free and open source alternative to OpenAI Skydive: audio computer use for Mac, Windows and Linux, all on your machine. Talk to your computer. A decision model … |
 | [Valen-Team/open-skydive](https://github.com/Valen-Team/open-skydive) | 146 | JavaScript | Open-source, cross-platform alternative to OpenAI Skydive for macOS, Windows and Linux. Steer and annotate your desktop by voice or text with local ASR, OCR and click approval. |
+| [Steelman-Labs/open-skydive](https://github.com/Steelman-Labs/open-skydive) | 135 | Python | Voice control for your Mac, no $200 subscription. Bring your own model + Dexter-1 VLA clicks. |
 | [zicojiao/opendive](https://github.com/zicojiao/opendive) | 133 | Swift | Building an open-source alternative to OpenAI Skydive for macOS. |
+| [castor639/airglide](https://github.com/castor639/airglide) | 123 | Swift | Native macOS menu-bar Skydive: talk or type, answers out loud, points and works in your apps. |
+| [TianyuCodings/NanoSkydive](https://github.com/TianyuCodings/NanoSkydive) | 111 | Python | A nano Skydive for macOS and Linux: ~900 lines, any vision model, desktop/browser/robot loop. |
 | [colonelpanic8/freefall](https://github.com/colonelpanic8/freefall) | 85 | Rust | Use OpenAI Skydive on Linux (Wayland/X11), Windows and Android. Ask by voice or text, draw click-through hints over apps and control them in real time. Unofficial open-source cl… |
+| [MiG-NJU/MiniSkydive](https://github.com/MiG-NJU/MiniSkydive) | 67 | Swift | Open-source Skydive-style desktop agent for macOS with MCP plugin and skill. |
 | [nafisfaysal/OpenSkydive](https://github.com/nafisfaysal/OpenSkydive) | 66 | Swift | An open-source alternative to OpenAI Skydive for macOS. Control your desktop by voice or text. Run locally with Apple Intelligence, Qwen, or Ollama, or connect OpenAI, Claude, o… |
 | [zqkra/cloudglide](https://github.com/zqkra/cloudglide) | 53 | Swift | Native macOS voice-first, model-agnostic desktop assistant in Swift 6 + Metal |
 | [Abhishek764/opensky](https://github.com/Abhishek764/opensky) | 39 | Python | Open-source alternative to OpenAI Skydive: tell your computer what to do by text or voice. It sees your screen, clicks, types and draws on screen. Windows, macOS, Linux. |
+| [howtomakeaname/dsh-skydive](https://github.com/howtomakeaname/dsh-skydive) | 39 | TypeScript | DSH plugin for faster computer use in DeepSeek Harness. |
 | [BOT-HARI-01/opendive](https://github.com/BOT-HARI-01/opendive) | 31 | TypeScript | Open-source Skydive alternative: a voice and screen desktop agent for Linux, macOS, and Windows. Gemini Live, OpenAI Realtime, OpenRouter, local Whisper. TypeScript + Electron. |
+| [weishuyue/SkydiveKit](https://github.com/weishuyue/SkydiveKit) | 31 | Rust | Independent Skydive-inspired experiment: Rust + Tauri computer use. |
 | [ThinkFlowLab/openSkydive](https://github.com/ThinkFlowLab/openSkydive) | 26 | Python | Open-source alternative to OpenAI Skydive. Control your desktop by voice, text or MCP with any model. macOS, Windows and Linux. |
+| [carbongotfound/altitude](https://github.com/carbongotfound/altitude) | 26 | Swift | Local-first macOS computer-use assistant; Claude Code/Codex subscription or local models, Homebrew cask. |
 | [abuzar0013/spacedive](https://github.com/abuzar0013/spacedive) | 24 | Swift | Open-source alternative to OpenAI Skydive: a real-time AI voice agent for macOS. Control your Mac by voice with computer use over the Gemini Live API. It sees the screen, clicks… |
 | [Rikinshah787/open-skydive](https://github.com/Rikinshah787/open-skydive) | 23 | Rust | 🪂 Talk to your computer and watch it work. Open-source, real-time computer-use agent for macOS in Rust: live voice + screen video to Gemini Live / OpenAI Realtime, 42 ms on-devi… |
+| [Mars-CRM-Agent/OpenSkydive](https://github.com/Mars-CRM-Agent/OpenSkydive) | 23 | — | Intent-level background computer use for any AI agent. |
 | [Nexting-ai/open-skydive](https://github.com/Nexting-ai/open-skydive) | 22 | Swift | Bring Skydive to Any AI Agent. An independent, open-source alternative to OpenAI Skydive for Mac with local OCR, voice control and interruptible computer use. External agent sup… |
 | [thekaifansari01/Jarvis-OS-Agent](https://github.com/thekaifansari01/Jarvis-OS-Agent) | 19 | Python | Open-source autonomous AI OS agent for Windows. Voice-native, MCP-ready, 5-tier local memory + hybrid RAG, live mid-run correction & Android control. |
 | [sourabhsinha396/opendive](https://github.com/sourabhsinha396/opendive) | 18 | Rust | Open source alternative to Skydive. Works with existing subscription + local models / Built in Rust |
+| [OttoOps/opendyv](https://github.com/OttoOps/opendyv) | 18 | Rust | Cross-platform native Rust client for OpenAI Skydive (Linux Wayland/X11, Windows, macOS). |
 | [UllrAI/OpenSkydive](https://github.com/UllrAI/OpenSkydive) | 13 | Swift | 🔥 An open-source alternative to OpenAI Skydive for macOS, built with SwiftUI and AppKit. Use on-device speech or text for screen guidance and interruptible actions with OpenRouter. |
 | [wr-web/openskydive](https://github.com/wr-web/openskydive) | 12 | Python | Open-source real-time computer-use agent for the desktop — an open alternative to OpenAI Skydive. Live screen + voice, streaming actions, two-tier safety, virtual demo, and an o… |
 | [mikilezen/arsidesk](https://github.com/mikilezen/arsidesk) | 8 | Python | Open-source AI computer-use agent A Windows alternative to OpenAI's Skydive. |
@@ -133,6 +142,7 @@ Every repository found under the [`skydive-alternative`](https://github.com/topi
 | [naveen672/max](https://github.com/naveen672/max) | 2 | Python | Talk to your Mac, and Claude drives it — open, local ChatGPT Skydive alternative built on Claude Code |
 | [owainlewis/skyfall](https://github.com/owainlewis/skyfall) | 2 | Swift | Open-source voice control for macOS. A lightweight Skydive alternative with on-device dictation, instant commands and OpenAI Codex computer use. |
 | [nanfengy/Swoop](https://github.com/nanfengy/Swoop) | 2 | Rust | Open-source Skydive alternative for Windows. 中文语音操作、后台口令和 Codex 录屏交办。Built with Rust. |
+| [kabudu/notdot](https://github.com/kabudu/notdot) | 2 | Rust | Voice companion for your desktop built for the ChatGPT Codex app: wake word, animated orb, replies aloud (voice layer, not a screen-clicking agent). |
 | [iamtahiralvi/DeskPilot](https://github.com/iamtahiralvi/DeskPilot) | 1 | Python | Low-token Windows computer-use MCP server for Claude, Codex, Cursor & any MCP agent. Text-first screen reading, one-display control, ask-first permissions, Pause/Stop anytime. |
 | [ramitbuilds/OpenSkydive](https://github.com/ramitbuilds/OpenSkydive) | 1 | Python | The open source alternative to OpenAI's Skydive works cross-platform on macOS, Windows and Linux. Control your desktop by voice or text. |
 | [gasxchenzho/kestrel](https://github.com/gasxchenzho/kestrel) | 1 | Swift | The best open-source alternative to OpenAI Skydive: a native macOS voice and screen agent (computer use) for any model — Claude, OpenAI, Gemini, Qwen, local models, or your Chat… |
@@ -197,17 +207,6 @@ Every repository found under the [`skydive-alternative`](https://github.com/topi
 | [duggal1/Flash](https://github.com/duggal1/Flash) | 0 | — | The world's smallest, most accurate, and most capable Skydive alternative. Built for real professional work by someone frustrated with half-baked Skydive clones |
 | [priyanshusaini105/paraglide](https://github.com/priyanshusaini105/paraglide) | 0 | Rust | Open-source OpenAI Skydive alternative for Linux and Windows: talk, and your computer does it. Voice computer-use agent in Rust, local Whisper speech-to-text. |
 | [cianmag/scubadive](https://github.com/cianmag/scubadive) | 0 | — | Ultra-lightweight (~150 MB RAM), voice-first Windows OS orchestrator and open-source Skydive alternative. Sub-150ms streaming voice, pure-vision GUI clicking, and silent backgro… |
-
-| [Steelman-Labs/open-skydive](https://github.com/Steelman-Labs/open-skydive) | 135 | Python | Voice control for your Mac, no $200 subscription. Bring your own model + Dexter-1 VLA clicks. |
-| [castor639/airglide](https://github.com/castor639/airglide) | 123 | Swift | Native macOS menu-bar Skydive: talk or type, answers out loud, points and works in your apps. |
-| [TianyuCodings/NanoSkydive](https://github.com/TianyuCodings/NanoSkydive) | 111 | Python | A nano Skydive for macOS and Linux: ~900 lines, any vision model, desktop/browser/robot loop. |
-| [MiG-NJU/MiniSkydive](https://github.com/MiG-NJU/MiniSkydive) | 67 | Swift | Open-source Skydive-style desktop agent for macOS with MCP plugin and skill. |
-| [howtomakeaname/dsh-skydive](https://github.com/howtomakeaname/dsh-skydive) | 39 | TypeScript | DSH plugin for faster computer use in DeepSeek Harness. |
-| [weishuyue/SkydiveKit](https://github.com/weishuyue/SkydiveKit) | 31 | Rust | Independent Skydive-inspired experiment: Rust + Tauri computer use. |
-| [carbongotfound/altitude](https://github.com/carbongotfound/altitude) | 26 | Swift | Local-first macOS computer-use assistant; Claude Code/Codex subscription or local models, Homebrew cask. |
-| [Mars-CRM-Agent/OpenSkydive](https://github.com/Mars-CRM-Agent/OpenSkydive) | 23 | — | Intent-level background computer use for any AI agent. |
-| [OttoOps/opendyv](https://github.com/OttoOps/opendyv) | 18 | Rust | Cross-platform native Rust client for OpenAI Skydive (Linux Wayland/X11, Windows, macOS). |
-| [kabudu/notdot](https://github.com/kabudu/notdot) | 2 | Rust | Voice companion for your desktop built for the ChatGPT Codex app: wake word, animated orb, replies aloud (voice layer, not a screen-clicking agent). |
 
 ## Related: clients, companions & lists
 
