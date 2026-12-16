@@ -55,15 +55,15 @@ Within 48 hours, dozens of open-source alternatives appeared. This page lists an
 
 | Freefall | Opensky | Cloudglide |
 |---|---|---|
-| <img src="https://raw.githubusercontent.com/walidboulanouar/freefall/main/assets/freefall-hook-talk-small.gif" width="360" alt="Freefall demo"> | <img src="https://raw.githubusercontent.com/saadkamal/opensky/main/docs/demo/opensky.gif" width="360" alt="Opensky demo"> | <img src="https://raw.githubusercontent.com/zqkra/cloudglide/main/assets/screenshots/island-settings-morph.png" width="360" alt="Cloudglide on macOS"> |
+| <img src="https://raw.githubusercontent.com/walidboulanouar/freefall/main/assets/freefall-hook-talk-small.gif" height="210" alt="Freefall demo"> | <img src="https://raw.githubusercontent.com/saadkamal/opensky/main/docs/demo/opensky.gif" height="210" alt="Opensky demo"> | <img src="https://raw.githubusercontent.com/zqkra/cloudglide/main/assets/screenshots/island-settings-morph.png" height="210" alt="Cloudglide on macOS"> |
 
 | DeskDive | iCode Dive | localdive |
 |---|---|---|
-| <img src="https://raw.githubusercontent.com/lymvista/DeskDive/main/assets/deskdive-demo.gif" width="360" alt="DeskDive live capture demo"> | <img src="https://raw.githubusercontent.com/icodehq/icode-dive/master/assets/branding/banner.png" width="360" alt="iCode Dive banner"> | <img src="https://raw.githubusercontent.com/EschatiaLabs/localdive/main/docs/brand/png/localdive-banner.png" width="360" alt="localdive banner"> |
+| <img src="https://raw.githubusercontent.com/lymvista/DeskDive/main/assets/deskdive-demo.gif" height="210" alt="DeskDive live capture demo"> | <img src="https://raw.githubusercontent.com/icodehq/icode-dive/master/assets/branding/banner.png" height="210" alt="iCode Dive banner"> | <img src="https://raw.githubusercontent.com/EschatiaLabs/localdive/main/docs/brand/png/localdive-banner.png" height="210" alt="localdive banner"> |
 
 | OpenSkydive (nafisfaysal) | Opendive (BOT-HARI) | OpenSkydive (UllrAI) |
 |---|---|---|
-| <img src="https://raw.githubusercontent.com/nafisfaysal/OpenSkydive/main/docs/visuals/canopy-light.jpg" width="360" alt="OpenSkydive canopy"> | <img src="https://raw.githubusercontent.com/BOT-HARI-01/opendive/main/docs/demo/opendive-demo.jpg" width="360" alt="Opendive demo"> | <img src="https://raw.githubusercontent.com/UllrAI/OpenSkydive/main/docs/assets/guide.webp" width="360" alt="UllrAI OpenSkydive guide"> |
+| <img src="https://raw.githubusercontent.com/nafisfaysal/OpenSkydive/main/docs/visuals/canopy-light.jpg" height="210" alt="OpenSkydive canopy"> | <img src="https://raw.githubusercontent.com/BOT-HARI-01/opendive/main/docs/demo/opendive-demo.jpg" height="210" alt="Opendive demo"> | <img src="https://raw.githubusercontent.com/UllrAI/OpenSkydive/main/docs/assets/guide.webp" height="210" alt="UllrAI OpenSkydive guide"> |
 
 Images are hotlinked from each project's own repository and remain © their authors; see each repo for license terms.
 
