@@ -197,7 +197,7 @@ Every repository found under the [`skydive-alternative`](https://github.com/topi
 | [Vansh-Sharmaa/voxclick](https://github.com/Vansh-Sharmaa/voxclick) | 0 | Python | Open-source alternative to OpenAI Skydive for Windows — voice & screen AI agent that clicks, types, and automates your desktop. |
 | [ayhan-gurbangeldiyev/openrustdive](https://github.com/ayhan-gurbangeldiyev/openrustdive) | 0 | HTML | An independent open-source alternative to OpenAI Skydive, in development for Apple Silicon Macs. Built in Rust. Speak. See. Act. |
 | [JEMINT/skydivelocal](https://github.com/JEMINT/skydivelocal) | 0 | Swift | Open-source, local alternative to OpenAI Skydive for Mac. Talk or type, and it does the work. Runs on Ollama. |
-| [awesome-agents-hq/awesome-skydive-alternatives](https://github.com/awesome-agents-hq/awesome-skydive-alternatives) | 0 | — | Curated list of open-source and developer alternatives to OpenAI Skydive (voice + vision desktop computer-use agents, VLA mouse-hand models, and GUI automation harnesses). |
+| [awesome-agents-hq/awesome-skydive-alternatives](https://github.com/awesome-agents-hq/awesome-skydive-alternatives) | 0 | — | Empty placeholder repository (no README yet, checked 16 December 2026) for a curated list of Skydive alternatives. |
 | [craftlab-ai/skycraft](https://github.com/craftlab-ai/skycraft) | 0 | Python | Open-source real-time desktop agent for Windows and Linux. Watches your screen, acts via mouse/keyboard/accessibility API, voice commands, MCP server, Rust GUI + Python brain. M… |
 | [XM-71-HOPE/openskydive](https://github.com/XM-71-HOPE/openskydive) | 0 | — | Open-source real-time computer-use agent for the desktop — an open alternative to OpenAI Skydive. Live screen + voice, streaming actions, two-tier safety, virtual demo, and an o… |
 | [Nomi011/NoseDive-](https://github.com/Nomi011/NoseDive-) | 0 | — | Skydive alternative for Android |
@@ -213,8 +213,20 @@ Every repository found under the [`skydive-alternative`](https://github.com/topi
 - [colonelpanic8/freefall](https://github.com/colonelpanic8/freefall) — unofficial Skydive client for Linux/Windows/Android (also in the table above).
 - [Wangnov/skydive-cli](https://github.com/Wangnov/skydive-cli) — unofficial CLI/skill to drive Skydive itself on macOS.
 - [kisara115522/Skydive-Mobile](https://github.com/kisara115522/Skydive-Mobile) — Android companion to view/control a Mac running Skydive.
-- [sleep2agi/Awesome-SkyDive](https://github.com/sleep2agi/Awesome-SkyDive) and [awesome-agents-hq/awesome-skydive-alternatives](https://github.com/awesome-agents-hq/awesome-skydive-alternatives) — other curated lists.
+- [sleep2agi/Awesome-SkyDive](https://github.com/sleep2agi/Awesome-SkyDive) — another curated list (English/中文), organised by architecture: dual-brain agents, cross-platform clients, fully local runtimes, native Rust/Swift/Go, MCP/robotics; also covers benchmarks (OSWorld, ScreenSpot) and deep-dive articles.
 - [phy17/RoboSky](https://github.com/phy17/RoboSky) — streaming multimodal harness for robotics, inspired by Skydive/Opensky.
+
+## Architecture patterns worth knowing
+
+Borrowed from how the field describes itself (see sleep2agi's list above); useful when comparing projects beyond star counts:
+
+1. **Change-gated screen streaming** — capture via OS-native APIs (ScreenCaptureKit, DXGI, PipeWire) and send only changed, downscaled frames instead of full screenshots.
+2. **Dual-brain split** — a fast decision model answers bounded real-time checks ("is this click destructive?") in well under a second; the frontier model only plans.
+3. **Line-by-line streaming execution** — one atomic command per line (`click x y`, `type "..."`), executed as each line arrives.
+4. **Zero-LLM instant grammar** — deterministic commands ("scroll down", "next tab") routed straight to OS input, ~1 ms.
+5. **Hard safety gates** — confirmation before irreversible actions, app-exclusion masks, dry-run overlays, instant interrupt (double-Esc, touching the mouse).
+
+Benchmarks referenced by these projects: [OSWorld](https://os-world.github.io/) for real desktop tasks and ScreenSpot/ScreenSpot-Pro for GUI grounding.
 
 ## Methodology & honesty notes
 
