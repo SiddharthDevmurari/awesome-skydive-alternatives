@@ -198,6 +198,17 @@ Every repository found under the [`skydive-alternative`](https://github.com/topi
 | [priyanshusaini105/paraglide](https://github.com/priyanshusaini105/paraglide) | 0 | Rust | Open-source OpenAI Skydive alternative for Linux and Windows: talk, and your computer does it. Voice computer-use agent in Rust, local Whisper speech-to-text. |
 | [cianmag/scubadive](https://github.com/cianmag/scubadive) | 0 | — | Ultra-lightweight (~150 MB RAM), voice-first Windows OS orchestrator and open-source Skydive alternative. Sub-150ms streaming voice, pure-vision GUI clicking, and silent backgro… |
 
+| [Steelman-Labs/open-skydive](https://github.com/Steelman-Labs/open-skydive) | 135 | Python | Voice control for your Mac, no $200 subscription. Bring your own model + Dexter-1 VLA clicks. |
+| [castor639/airglide](https://github.com/castor639/airglide) | 123 | Swift | Native macOS menu-bar Skydive: talk or type, answers out loud, points and works in your apps. |
+| [TianyuCodings/NanoSkydive](https://github.com/TianyuCodings/NanoSkydive) | 111 | Python | A nano Skydive for macOS and Linux: ~900 lines, any vision model, desktop/browser/robot loop. |
+| [MiG-NJU/MiniSkydive](https://github.com/MiG-NJU/MiniSkydive) | 67 | Swift | Open-source Skydive-style desktop agent for macOS with MCP plugin and skill. |
+| [howtomakeaname/dsh-skydive](https://github.com/howtomakeaname/dsh-skydive) | 39 | TypeScript | DSH plugin for faster computer use in DeepSeek Harness. |
+| [weishuyue/SkydiveKit](https://github.com/weishuyue/SkydiveKit) | 31 | Rust | Independent Skydive-inspired experiment: Rust + Tauri computer use. |
+| [carbongotfound/altitude](https://github.com/carbongotfound/altitude) | 26 | Swift | Local-first macOS computer-use assistant; Claude Code/Codex subscription or local models, Homebrew cask. |
+| [Mars-CRM-Agent/OpenSkydive](https://github.com/Mars-CRM-Agent/OpenSkydive) | 23 | — | Intent-level background computer use for any AI agent. |
+| [OttoOps/opendyv](https://github.com/OttoOps/opendyv) | 18 | Rust | Cross-platform native Rust client for OpenAI Skydive (Linux Wayland/X11, Windows, macOS). |
+| [kabudu/notdot](https://github.com/kabudu/notdot) | 2 | Rust | Voice companion for your desktop built for the ChatGPT Codex app: wake word, animated orb, replies aloud (voice layer, not a screen-clicking agent). |
+
 ## Related: clients, companions & lists
 
 - [colonelpanic8/freefall](https://github.com/colonelpanic8/freefall) — unofficial Skydive client for Linux/Windows/Android (also in the table above).
