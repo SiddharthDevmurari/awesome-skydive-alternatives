@@ -32,7 +32,6 @@ Within 48 hours, dozens of open-source alternatives appeared. This page lists an
 
 | Project | Stars | Platforms | Models | Local / offline | Install | Safety & control | Best for |
 |---|---:|---|---|---|---|---|---|
-
 | <img src="https://raw.githubusercontent.com/walidboulanouar/freefall/main/assets/freefall-logo-light.png" width="72" alt="Freefall logo"><br>[Freefall](https://github.com/walidboulanouar/freefall) | 15,735 | macOS 14+ | Any model: Claude, Gemini, OpenAI, local | Partial (model-dependent) | macOS app download | Approval gates, interrupt, what-leaves-your-computer docs, MCP | Most popular; the reference clone |
 | <img src="https://raw.githubusercontent.com/Anil-matcha/open-skydive/main/assets/openskydive-logo-light.png" width="72" alt="open-skydive (Anil Matcha) logo"><br>[open-skydive (Anil Matcha)](https://github.com/Anil-matcha/open-skydive) | 3,757 | macOS | Claude, Gemini, OpenAI, DeepSeek, OpenRouter, Ollama | Yes, with Ollama | Install script | Safety section, MCP | Model choice on Mac. Note: repo created 2023, repurposed — stars predate Skydive |
 | <img src="https://raw.githubusercontent.com/saadkamal/opensky/main/docs/banner.png" width="72" alt="Opensky logo"><br>[Opensky](https://github.com/saadkamal/opensky) | 1,917 | macOS, Windows, Linux | ChatGPT/Codex, Gemini Live, OpenAI Realtime, OpenRouter | Yes: Ollama + Whisper offline | Signed installers | Interrupt, local commands | Best cross-platform all-rounder |
@@ -57,9 +56,13 @@ Within 48 hours, dozens of open-source alternatives appeared. This page lists an
 | Freefall | Opensky | Cloudglide |
 |---|---|---|
 | <img src="https://raw.githubusercontent.com/walidboulanouar/freefall/main/assets/freefall-hook-talk-small.gif" width="360" alt="Freefall demo"> | <img src="https://raw.githubusercontent.com/saadkamal/opensky/main/docs/demo/opensky.gif" width="360" alt="Opensky demo"> | <img src="https://raw.githubusercontent.com/zqkra/cloudglide/main/assets/screenshots/macbook-demo-overview.png" width="360" alt="Cloudglide on macOS"> |
+
 | DeskDive | iCode Dive | localdive |
+|---|---|---|
 | <img src="https://raw.githubusercontent.com/lymvista/DeskDive/main/assets/deskdive-logo-light.png" width="360" alt="DeskDive logo"> | <img src="https://raw.githubusercontent.com/icodehq/icode-dive/master/assets/branding/banner.png" width="360" alt="iCode Dive banner"> | <img src="https://raw.githubusercontent.com/EschatiaLabs/localdive/main/docs/brand/png/localdive-banner.png" width="360" alt="localdive banner"> |
+
 | OpenSkydive (nafisfaysal) | Opendive (BOT-HARI) | OpenSkydive (UllrAI) |
+|---|---|---|
 | <img src="https://raw.githubusercontent.com/nafisfaysal/OpenSkydive/main/docs/visuals/canopy-light.jpg" width="360" alt="OpenSkydive canopy"> | <img src="https://raw.githubusercontent.com/BOT-HARI-01/opendive/main/docs/demo/opendive-demo.jpg" width="360" alt="Opendive demo"> | <img src="https://raw.githubusercontent.com/UllrAI/OpenSkydive/main/docs/assets/guide.webp" width="360" alt="UllrAI OpenSkydive guide"> |
 
 Images are hotlinked from each project's own repository and remain © their authors; see each repo for license terms.
@@ -78,7 +81,6 @@ Every repository found under the [`skydive-alternative`](https://github.com/topi
 
 | Repository | Stars | Language | Description |
 |---|---:|---|---|
-
 | [walidboulanouar/freefall](https://github.com/walidboulanouar/freefall) | 15,735 | Python | The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model. |
 | [Anil-matcha/open-skydive](https://github.com/Anil-matcha/open-skydive) | 3,757 | Python | Open-source voice-and-screen agent. Say it, your Mac does it. |
 | [saadkamal/opensky](https://github.com/saadkamal/opensky) | 1,917 | JavaScript | The best open-source alternative to OpenAI Skydive for macOS, Windows and Linux. Control your desktop by voice or text with ChatGPT or Gemini Live, or run offline with Ollama an… |
