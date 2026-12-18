@@ -6,7 +6,7 @@ makes up to ~24. Set GITHUB_TOKEN in the environment to raise the limit.
 The curated comparison table in README.md is edited by hand; this script
 only refreshes the raw index data.
 """
-import json, os, urllib.request, urllib.parse
+import json, os, re, sys, urllib.request, urllib.parse
 
 QUERIES = ["topic:skydive-alternative", "topic:openai-skydive",
            "topic:skydive", "topic:open-skydive",
@@ -40,5 +40,31 @@ def main():
     json.dump(items, open(out, "w"), indent=1)
     print(f"{len(items)} repositories written to data.json")
 
+def check_images():
+    """Fail if any <img> in README.md does not return an image.
+
+    Run after every update: upstream repos rename or delete banners,
+    and a 404 image is invisible in the Markdown source.
+    """
+    readme = os.path.join(os.path.dirname(__file__), "..", "README.md")
+    urls = sorted(set(re.findall(r'<img src="([^"]+)"', open(readme).read())))
+    broken = []
+    for url in urls:
+        req = urllib.request.Request(url, method="HEAD",
+                                     headers={"User-Agent": "awesome-skydive-alternatives"})
+        try:
+            with urllib.request.urlopen(req, timeout=20) as resp:
+                ctype = resp.headers.get_content_type()
+                if resp.status != 200 or not ctype.startswith("image/"):
+                    broken.append((url, resp.status, ctype))
+        except Exception as exc:
+            broken.append((url, str(exc), ""))
+    for url, status, ctype in broken:
+        print(f"BROKEN {status} {ctype} {url}")
+    print(f"{len(urls)} images checked, {len(broken)} broken")
+    return 1 if broken else 0
+
 if __name__ == "__main__":
+    if "--check-images" in sys.argv:
+        sys.exit(check_images())
     main()
