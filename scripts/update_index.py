@@ -2,14 +2,18 @@
 """Refresh data.json from the GitHub search API (topics + search).
 
 Unauthenticated GitHub API allows ~10 search requests/minute; this script
-makes 12. Set GITHUB_TOKEN in the environment to raise the limit.
+makes up to ~24. Set GITHUB_TOKEN in the environment to raise the limit.
 The curated comparison table in README.md is edited by hand; this script
 only refreshes the raw index data.
 """
 import json, os, urllib.request, urllib.parse
 
 QUERIES = ["topic:skydive-alternative", "topic:openai-skydive",
-           '"alternative to OpenAI Skydive"', '"Skydive alternative"']
+           "topic:skydive", "topic:open-skydive",
+           "topic:openai-skydive-alternative",
+           '"alternative to OpenAI Skydive" in:name,description',
+           '"Skydive alternative" in:name,description',
+           '"OpenAI Skydive" in:name,description']
 
 def search(query, page):
     url = "https://api.github.com/search/repositories?" + urllib.parse.urlencode(
